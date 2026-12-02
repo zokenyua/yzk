@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:20:43+08:00",
+  "updated_at": "2026-12-02T11:27:45+08:00",
   "source": "天天基金网（非官方接口，仅供参考，不构成投资建议）",
   "companies": [
     {
@@ -955,7 +955,7 @@
         {
           "code": "031611",
           "name": "招商纳斯达克100ETF发起式联接(QDII)T",
-          "buy_status": null,
+          "buy_status": "暂停申购",
           "daily_limit": null,
           "nav": null,
           "nav_date": null
@@ -1391,7 +1391,7 @@
         {
           "code": "513290",
           "name": "纳指生物科技ETF汇添富",
-          "buy_status": "场内交易",
+          "buy_status": "暂停申购",
           "daily_limit": null,
           "nav": null,
           "nav_date": null
