@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:43:24+08:00",
+  "updated_at": "2026-12-04T23:21:28+08:00",
   "source": "天天基金网（非官方接口，仅供参考，不构成投资建议）",
   "companies": [
     {
@@ -18,6 +18,14 @@
           "name": "万家纳斯达克100指数发起式(QDII)C",
           "buy_status": "限大额",
           "daily_limit": "5.00元",
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "031256",
+          "name": "万家纳斯达克100指数发起式(QDII)T",
+          "buy_status": "封闭期",
+          "daily_limit": null,
           "nav": null,
           "nav_date": null
         }
@@ -108,6 +116,22 @@
           "name": "华安标普全球石油指数(LOF)C",
           "buy_status": "限大额",
           "daily_limit": "10.00万元",
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "030911",
+          "name": "华安纳斯达克100ETF联接(QDII)T",
+          "buy_status": null,
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "030915",
+          "name": "华安标普全球石油指数(LOF)T",
+          "buy_status": null,
+          "daily_limit": null,
           "nav": null,
           "nav_date": null
         },
@@ -205,6 +229,14 @@
           "nav_date": null
         },
         {
+          "code": "032204",
+          "name": "华宝纳斯达克精选股票发起式(QDII)T",
+          "buy_status": null,
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
           "code": "162411",
           "name": "华宝标普油气上游股票人民币A",
           "buy_status": "暂停申购",
@@ -290,6 +322,22 @@
           "code": "021000",
           "name": "南方纳斯达克100指数发起(QDII)I",
           "buy_status": "限大额",
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "030820",
+          "name": "南方美国精选REIT指数(QDII-LOF)T",
+          "buy_status": null,
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "032025",
+          "name": "南方纳斯达克100指数发起(QDII)T",
+          "buy_status": null,
           "daily_limit": null,
           "nav": null,
           "nav_date": null
@@ -423,6 +471,30 @@
           "code": "024237",
           "name": "博时纳斯达克100ETF发起式联接(QDII)I人民币",
           "buy_status": "暂停申购",
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "030104",
+          "name": "博时标普石油天然气勘探及生产精选行业指数发起(QDII)T人民币",
+          "buy_status": null,
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "030171",
+          "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
+          "buy_status": null,
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "031837",
+          "name": "博时标普500ETF联接T",
+          "buy_status": null,
           "daily_limit": null,
           "nav": null,
           "nav_date": null
@@ -694,6 +766,22 @@
           "daily_limit": null,
           "nav": null,
           "nav_date": null
+        },
+        {
+          "code": "030178",
+          "name": "天弘纳斯达克100指数发起(QDII)T",
+          "buy_status": "开放申购",
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "031530",
+          "name": "天弘标普500发起(QDII-FOF)T",
+          "buy_status": "开放申购",
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
         }
       ]
     },
@@ -857,6 +945,14 @@
         {
           "code": "021778",
           "name": "广发纳指100ETF联接(QDII)人民币F",
+          "buy_status": "限大额",
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "030959",
+          "name": "广发纳斯达克100ETF联接人民币(QDII)T",
           "buy_status": "暂停申购",
           "daily_limit": null,
           "nav": null,
@@ -920,6 +1016,14 @@
           "name": "建信纳斯达克100指数(QDII)D人民币",
           "buy_status": "限大额",
           "daily_limit": "10.00元",
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "031065",
+          "name": "建信纳斯达克100指数(QDII)T人民币",
+          "buy_status": null,
+          "daily_limit": null,
           "nav": null,
           "nav_date": null
         },
@@ -1179,6 +1283,14 @@
           "nav_date": null
         },
         {
+          "code": "030454",
+          "name": "易方达标普消费品指数T",
+          "buy_status": null,
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
           "code": "118002",
           "name": "易方达标普消费品指数A",
           "buy_status": "开放申购",
@@ -1280,6 +1392,14 @@
           "nav_date": null
         },
         {
+          "code": "030815",
+          "name": "景顺长城纳斯达克科技ETF联接(QDII)T人民币",
+          "buy_status": null,
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
           "code": "159509",
           "name": "纳指科技ETF景顺",
           "buy_status": "场内交易",
@@ -1367,6 +1487,22 @@
         {
           "code": "021773",
           "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币E",
+          "buy_status": "暂停申购",
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "030547",
+          "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币T",
+          "buy_status": "限大额",
+          "daily_limit": null,
+          "nav": null,
+          "nav_date": null
+        },
+        {
+          "code": "030574",
+          "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
           "buy_status": "暂停申购",
           "daily_limit": null,
           "nav": null,
