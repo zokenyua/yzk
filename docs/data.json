@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:03:07+08:00",
+  "updated_at": "2026-12-09T22:04:25+08:00",
   "source": "天天基金网（非官方接口，仅供参考，不构成投资建议）",
   "companies": [
     {
@@ -493,7 +493,7 @@
         },
         {
           "code": "031837",
-          "name": "博时标普500ETF联接T",
+          "name": "博时标普500ETF联接T(人民币)",
           "buy_status": null,
           "daily_limit": null,
           "nav": null,
