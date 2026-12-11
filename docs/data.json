@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:25:32+08:00",
+  "updated_at": "2026-12-12T01:25:35+08:00",
   "source": "天天基金网（非官方接口，仅供参考，不构成投资建议）",
   "companies": [
     {
@@ -329,7 +329,7 @@
         {
           "code": "030820",
           "name": "南方美国精选REIT指数(QDII-LOF)T",
-          "buy_status": null,
+          "buy_status": "开放申购",
           "daily_limit": null,
           "nav": null,
           "nav_date": null
@@ -337,7 +337,7 @@
         {
           "code": "032025",
           "name": "南方纳斯达克100指数发起(QDII)T",
-          "buy_status": null,
+          "buy_status": "限大额",
           "daily_limit": null,
           "nav": null,
           "nav_date": null
@@ -640,8 +640,8 @@
         {
           "code": "160213",
           "name": "国泰纳斯达克100指数",
-          "buy_status": "暂停申购",
-          "daily_limit": null,
+          "buy_status": "限大额",
+          "daily_limit": "10.00元",
           "nav": null,
           "nav_date": null
         },
