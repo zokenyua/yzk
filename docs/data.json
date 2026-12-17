@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:02:03+08:00",
+  "updated_at": "2026-12-17T21:48:25+08:00",
   "source": "天天基金网（非官方接口，仅供参考，不构成投资建议）",
   "companies": [
     {
@@ -1080,8 +1080,8 @@
         {
           "code": "017641",
           "name": "摩根标普500指数(QDII)人民币A",
-          "buy_status": "限大额",
-          "daily_limit": "10.00元",
+          "buy_status": "暂停申购",
+          "daily_limit": null,
           "nav": null,
           "nav_date": null
         },
@@ -1104,16 +1104,16 @@
         {
           "code": "019172",
           "name": "摩根纳斯达克100指数(QDII)人民币A",
-          "buy_status": "限大额",
-          "daily_limit": "10.00元",
+          "buy_status": "暂停申购",
+          "daily_limit": null,
           "nav": null,
           "nav_date": null
         },
         {
           "code": "019173",
           "name": "摩根纳斯达克100指数(QDII)人民币C",
-          "buy_status": "限大额",
-          "daily_limit": "10.00元",
+          "buy_status": "暂停申购",
+          "daily_limit": null,
           "nav": null,
           "nav_date": null
         },
@@ -1136,8 +1136,8 @@
         {
           "code": "019305",
           "name": "摩根标普500指数(QDII)人民币C",
-          "buy_status": "限大额",
-          "daily_limit": "10.00元",
+          "buy_status": "暂停申购",
+          "daily_limit": null,
           "nav": null,
           "nav_date": null
         }
